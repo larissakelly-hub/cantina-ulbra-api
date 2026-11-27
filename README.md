@@ -2,9 +2,8 @@
 
 API REST para controlar produtos, pedidos e relatórios da cantina do campus. Trabalho prático da disciplina de Desenvolvimento Back-End (ULBRA), Aula 6, professor Victor Costa Melo.
 
-**Integrantes da dupla:**
-- Larissa (sobrenome)
-- Nome do(a) colega
+**Integrante:**
+- Larissa Kelly Silva
 
 ## Tecnologias utilizadas
 
